@@ -1,0 +1,18 @@
+[package]
+name = "packet-transport-tcp"
+version = "1.0.0"
+edition = "2021"
+authors = ["Wang Yuchen <fancifulwyc@gmail.com>"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/WangYuchenC/packet-transport-tcp"
+description = "Transport plugin for packet-cli"
+readme = "README.md"
+rust-version = "1.95"
+
+[dependencies]
+packet-transport = { git = "https://github.com/WangYuchenC/packet-transport.git", version = "1.0.1"}
+packet-core = { git = "https://github.com/WangYuchenC/packet-core.git", version = "1.0.1" }
+tokio = { version = "1.40", features = ["full"] }
+async-trait = "0.1"
+serde = { version = "1.0", features = ["derive"] }
+tracing = "0.1"
